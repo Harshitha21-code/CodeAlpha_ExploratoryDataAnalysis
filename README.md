@@ -282,10 +282,9 @@ Open the notebook:
 
 Run the cells to reproduce the analysis.
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
-
 CodeAlpha_Exploratory_Data_Analysis/
 │
 ├── data/
@@ -314,6 +313,7 @@ CodeAlpha_Exploratory_Data_Analysis/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
 
 ## 📚 Skills Gained
 
